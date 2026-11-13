@@ -4,9 +4,9 @@
       "asset": "MemDBG-ps5.elf",
       "desc": "MemDBG memory debugger / trainer daemon",
       "repo": "seregonwar/MemDBG",
-      "sha256": "2fbdc9f0b21043619b1c32b512df47b3ddf79a99f096243c0d48f5ffc14e1906",
-      "size": 1271008,
-      "tag": "nightly-20260930-g6e493c9"
+      "sha256": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
+      "size": 1256544,
+      "tag": "nightly-20261112-g6e31144"
     },
     "zftpd-ps5-zhttp.elf": {
       "asset": "zftpd-ps5-zhttp-v1.7.0.elf",
@@ -25,5 +25,5 @@
       "tag": "v1.7.0"
     }
   },
-  "updated_at": "2026-10-28T10:39:05Z"
+  "updated_at": "2026-11-13T12:19:51Z"
 }
