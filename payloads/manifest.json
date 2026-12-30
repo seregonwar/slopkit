@@ -9,21 +9,21 @@
       "tag": "nightly-20261112-g6e31144"
     },
     "zftpd-ps5-zhttp.elf": {
-      "asset": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "asset": "zftpd-ps5-zhttp-v1.9.0.elf",
       "desc": "zftpd FTP + web file explorer (zhttp)",
       "repo": "seregonwar/zftpd",
-      "sha256": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
-      "size": 19295856,
-      "tag": "v1.8.1"
+      "sha256": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7",
+      "size": 19542984,
+      "tag": "v1.9.0"
     },
     "zftpd-ps5.elf": {
-      "asset": "zftpd-ps5-v1.8.1.elf",
+      "asset": "zftpd-ps5-v1.9.0.elf",
       "desc": "zftpd FTP server (replaces the legacy ftpsrv)",
       "repo": "seregonwar/zftpd",
-      "sha256": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
-      "size": 486928,
-      "tag": "v1.8.1"
+      "sha256": "17a245b6ef85bfcc887c177869f556cba8c0c0fdaf78792c480b4fce81b3e686",
+      "size": 487880,
+      "tag": "v1.9.0"
     }
   },
-  "updated_at": "2026-12-27T11:14:46Z"
+  "updated_at": "2026-12-30T11:58:49Z"
 }
